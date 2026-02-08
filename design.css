@@ -1,0 +1,19 @@
+html {
+    background-color: rgb(14, 15, 15);
+}
+
+span {
+    display: block;
+    opacity: 0;
+    animation: reveal .5 forwards var(--d);
+    text-align: center;
+    color: green;
+}
+@keyframes reveal {
+    from {
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+    }
+}
